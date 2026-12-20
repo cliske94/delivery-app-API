@@ -29,3 +29,7 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Eclipse build output (held a copy of application.properties)
+bin/
+.env
